@@ -1,2 +1,0 @@
-Playbooks contain Plays for groups of hosts.
-Plays contain roles and/or tasks to converge to desired state.
