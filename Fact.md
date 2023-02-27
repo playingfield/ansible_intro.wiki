@@ -1,1 +1,0 @@
-A variable that contains information about a specific host.
