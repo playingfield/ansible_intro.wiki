@@ -1,1 +1,0 @@
-A remote machine (computer or network appliance) managed by Ansible.
